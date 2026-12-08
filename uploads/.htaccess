@@ -1,0 +1,6 @@
+# Nonaktifkan eksekusi skrip di folder uploads untuk keamanan hosting
+Options -Indexes
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|php8|phar|cgi|pl|py|sh|exe)$">
+    Require all denied
+</FilesMatch>
+RemoveHandler .php .phtml .php8

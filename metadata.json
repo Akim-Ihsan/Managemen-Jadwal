@@ -1,0 +1,6 @@
+{
+  "name": "GEGER TIMETABLE — SMKN 1 Geger Madiun",
+  "description": "Integrated School Scheduling & Information System berbasis PHP Native 8.x, MySQL/MariaDB, Bootstrap 5, Chart.js, dan integrasi import aSc TimeTables untuk SMKN 1 Geger Madiun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
